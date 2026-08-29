@@ -26,7 +26,7 @@ export default function HeaderSection() {
             <img
               src={personalInfo.avatar}
               alt={personalInfo.name}
-              className="w-full max-w-[52rem] h-auto aspect-[52/60] object-cover rounded-t-[160px]"
+              className="w-full max-w-[20rem] md:max-w-[24rem] h-auto aspect-[3/4] object-cover rounded-t-[8rem]"
             />
           </div>
 

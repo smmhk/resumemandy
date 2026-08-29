@@ -18,7 +18,7 @@ export default function ContactSection() {
               <img 
                 src={personalInfo.avatar} 
                 alt={personalInfo.name}
-                className="w-48 h-64 object-cover"
+                className="w-36 h-48 md:w-40 md:h-52 object-cover rounded-t-[5rem]"
               />
             </div>
             
