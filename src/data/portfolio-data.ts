@@ -13,6 +13,8 @@ import type {
   SocialLink,
 } from "@/types/portfolio";
 
+import avatarAsset from "@/assets/Mandy.png.asset.json";
+
 // ===== Portfolio Data =====
 
 export const personalInfo: PersonalInfo = {
