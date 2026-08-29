@@ -1,5 +1,7 @@
 import { projects } from "@/data/portfolio-data";
 import SplitSection from "@/components/ui/split-section";
+import SlideGallery from "@/components/SlideGallery";
+
 
 /**
  * ProjectsSection Component
