@@ -23,7 +23,7 @@ export const personalInfo: PersonalInfo = {
   location: { city: "Vancouver, BC", country: "Canada" },
   website: "github.com/smmhk",
   email: "smmhk21@gmail.com",
-  avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&h=1000&fit=crop&crop=faces",
+  avatar: avatarAsset.url,
   bio: "I'm a data-focused professional with a background in statistics, data science, and backend development. I combine hands-on experience with Python, SQL, and data analysis with a strong understanding of technology and business operations. I enjoy turning complex data into clear, actionable insights that support better decisions and solve real-world problems.",
   skills: "Python, SQL, Pandas, NumPy, Statistical Analysis, Data Visualization, Tableau, Microsoft Excel, PostgreSQL, BigQuery, scikit-learn, Git, GitHub, REST API",
 };
