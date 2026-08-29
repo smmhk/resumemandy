@@ -56,7 +56,10 @@ export default function ProjectsSection() {
                   </a>
                 )}
               </div>
+
+              {project.id === "proj-4" && <SlideGallery title={project.name} />}
             </div>
+
           </div>
         ))}
       </div>
