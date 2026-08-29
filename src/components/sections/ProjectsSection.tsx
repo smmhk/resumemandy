@@ -1,5 +1,7 @@
 import { projects } from "@/data/portfolio-data";
 import SplitSection from "@/components/ui/split-section";
+import SlideGallery from "@/components/SlideGallery";
+
 
 /**
  * ProjectsSection Component
@@ -54,7 +56,10 @@ export default function ProjectsSection() {
                   </a>
                 )}
               </div>
+
+              {project.id === "proj-4" && <SlideGallery title={project.name} />}
             </div>
+
           </div>
         ))}
       </div>
