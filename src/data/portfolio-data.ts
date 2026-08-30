@@ -106,7 +106,7 @@ export const projects: Project[] = [
     id: "proj-5",
     name: "Mancouver",
     description:
-      "A tennis court reservation platform built to simplify booking and management of tennis courts. Designed and developed the full application with a focus on clean user experience and reliable backend services.",
+      "An AI-assisted tennis court reservation platform created with Lovable and Supabase. I brought the generated code into GitHub and a local development environment to explore the project structure, understand the codebase, and make minor modifications to the application. This project gave me hands-on experience working with an AI-assisted development workflow and understanding a modern web application's frontend and backend structure.",
     techStack: ["Web Development", "REST API", "Database Design"],
     liveUrl: "https://mancouvertennis.live/home",
     githubUrl: "https://github.com/smmhk",
