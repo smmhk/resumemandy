@@ -14,6 +14,7 @@ import type {
 } from "@/types/portfolio";
 
 import avatarAsset from "@/assets/Mandy.png.asset.json";
+import charlieScreenshotAsset from "@/assets/charlie-chocolate-screenshot.png.asset.json";
 
 // ===== Portfolio Data =====
 
@@ -72,7 +73,9 @@ export const projects: Project[] = [
     description:
       "Developing an end-to-end omnichannel retail data platform inspired by Purdys Chocolatier, integrating simulated e-commerce and POS data with Square to create a unified data workflow. Using Python and Pandas to clean and transform product data, map source fields to Square Catalog API structures, generate JSON payloads, validate API responses, and store Square object IDs for future data synchronization.",
     techStack: ["Python", "Pandas", "Square API", "REST API", "JSON", "Data Integration"],
+    liveUrl: "https://choco-magic-shop.lovable.app/",
     githubUrl: "https://github.com/smmhk/chocolate-commerce-data-platform",
+    imageUrl: charlieScreenshotAsset.url,
     status: "active",
     category: "Personal Project | In Progress",
     featured: true,
