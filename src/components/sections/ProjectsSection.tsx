@@ -15,10 +15,28 @@ export default function ProjectsSection() {
         {projects.map((project, index) => (
           <div key={project.id}>
             {index > 0 && <hr className="border-t border-foreground/15 mb-16 md:mb-20" />}
-            <div className="space-y-3">
-              <h3 className="text-large leading-tight">
-                {project.name}
-              </h3>
+            <div
+              className={`
+                space-y-3
+                ${project.featured ? "p-6 md:p-8 -mx-6 md:-mx-8 border border-foreground/15 bg-foreground/[0.02]" : ""}
+              `}
+            >
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <h3 className="text-large leading-tight">
+                  {project.name}
+                </h3>
+                {project.featured && (
+                  <span className="text-tiny px-3 py-1 border border-foreground/15 whitespace-nowrap">
+                    Featured
+                  </span>
+                )}
+              </div>
+
+              {project.category && (
+                <p className="text-small text-muted-foreground mt-1">
+                  {project.category}
+                </p>
+              )}
 
               <p className="text-body leading-relaxed mt-6">
                 {project.description}

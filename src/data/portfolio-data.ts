@@ -67,6 +67,38 @@ export const speaking: Speaking[] = [];
 
 export const projects: Project[] = [
   {
+    id: "proj-6",
+    name: "Omnichannel Retail Data Platform — Charlie's Chocolate Factory",
+    description:
+      "Developing an end-to-end omnichannel retail data platform inspired by Purdys Chocolatier, integrating simulated e-commerce and POS data with Square to create a unified data workflow. Using Python and Pandas to clean and transform product data, map source fields to Square Catalog API structures, generate JSON payloads, validate API responses, and store Square object IDs for future data synchronization.",
+    techStack: ["Python", "Pandas", "Square API", "REST API", "JSON", "Data Integration"],
+    githubUrl: "https://github.com/smmhk",
+    status: "active",
+    category: "Personal Project | In Progress",
+    featured: true,
+  },
+  {
+    id: "proj-5",
+    name: "Mancouver — Tennis Meetup & Reservation Web Application",
+    description:
+      "Created a tennis meetup and reservation web application using Lovable, with features for hosting and joining sessions, court selection, participant management, and session reminders. I integrated the AI-generated codebase with GitHub and ran it in my local development environment to explore the React/TypeScript project structure, understand the application logic and data flow, and make minor code modifications. This project gave me hands-on experience with AI-assisted development, Supabase, database-backed web applications, and Git-based development workflows.",
+    techStack: ["Lovable", "React", "TypeScript", "Supabase", "GitHub", "AI-Assisted Development"],
+    liveUrl: "https://mancouvertennis.live/home",
+    githubUrl: "https://github.com/smmhk",
+    status: "active",
+    category: "Personal Project | AI-Assisted Development",
+    featured: true,
+  },
+  {
+    id: "proj-4",
+    name: "The Decline of Entrepreneurship in Canada",
+    description:
+      "Investigated the hypothesis that entrepreneurship in Canada has declined despite population growth. Collected and analyzed data using Excel and visualized the findings with Tableau to identify key factors influencing the trend.",
+    techStack: ["Excel", "Tableau", "Statistical Analysis", "Data Visualization"],
+    githubUrl: "https://github.com/smmhk",
+    status: "active",
+  },
+  {
     id: "proj-1",
     name: "Personal Finance Tracker",
     description:
@@ -88,27 +120,8 @@ export const projects: Project[] = [
     id: "proj-3",
     name: "World Disaster Analysis",
     description:
-      "Performed data analysis and visualization using Jupyter Notebook, Pandas, NumPy, and Matplotlib. Applied statistical methods including Pearson correlation and independent t-tests to evaluate relationships and the significance of findings.",
+      "Performed data analysis and visualization using Jupyter Notebook, Pandas, NumPy, and Matplotlib. Applied statistical methods including Pearson correlation and independent t-tests to evaluate relationships and the significance of the findings.",
     techStack: ["Python", "Pandas", "NumPy", "Matplotlib", "Jupyter Notebook"],
-    githubUrl: "https://github.com/smmhk",
-    status: "active",
-  },
-  {
-    id: "proj-4",
-    name: "The Decline of Entrepreneurship in Canada",
-    description:
-      "Investigated the hypothesis that entrepreneurship in Canada has declined despite population growth. Collected and analyzed data using Excel and visualized the findings with Tableau to identify key factors influencing the trend.",
-    techStack: ["Excel", "Tableau", "Statistical Analysis", "Data Visualization"],
-    githubUrl: "https://github.com/smmhk",
-    status: "active",
-  },
-  {
-    id: "proj-5",
-    name: "Mancouver",
-    description:
-      "An AI-assisted tennis court reservation platform created with Lovable and Supabase. I brought the generated code into GitHub and a local development environment to explore the project structure, understand the codebase, and make minor modifications to the application. This project gave me hands-on experience working with an AI-assisted development workflow and understanding a modern web application's frontend and backend structure.",
-    techStack: ["Web Development", "REST API", "Database Design"],
-    liveUrl: "https://mancouvertennis.live/home",
     githubUrl: "https://github.com/smmhk",
     status: "active",
   },
