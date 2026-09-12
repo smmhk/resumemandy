@@ -57,6 +57,8 @@ export interface Project {
   liveUrl?: string;
   githubUrl?: string;
   status: "active" | "archived";
+  category?: string;
+  featured?: boolean;
 }
 
 export interface Education {
