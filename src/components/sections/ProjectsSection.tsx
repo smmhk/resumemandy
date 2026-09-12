@@ -38,6 +38,22 @@ export default function ProjectsSection() {
                 </p>
               )}
 
+              {project.imageUrl && (
+                <a
+                  href={project.liveUrl || project.imageUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block mt-6 overflow-hidden border border-foreground/15"
+                >
+                  <img
+                    src={project.imageUrl}
+                    alt={`${project.name} preview`}
+                    className="w-full h-auto object-cover hover:scale-[1.02] transition-transform duration-500"
+                    loading="lazy"
+                  />
+                </a>
+              )}
+
               <p className="text-body leading-relaxed mt-6">
                 {project.description}
               </p>
@@ -53,13 +69,13 @@ export default function ProjectsSection() {
                 ))}
               </div>
 
-              <div className="flex flex-wrap gap-6 mt-6">
+              <div className="flex flex-wrap gap-4 mt-6">
                 {project.liveUrl && (
                   <a
                     href={project.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-small underline hover:text-muted-foreground transition-colors"
+                    className="text-small px-4 py-2 border border-foreground/15 hover:bg-foreground hover:text-background transition-colors"
                   >
                     Live Site
                   </a>
@@ -69,7 +85,7 @@ export default function ProjectsSection() {
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-small underline hover:text-muted-foreground transition-colors"
+                    className="text-small px-4 py-2 border border-foreground/15 hover:bg-foreground hover:text-background transition-colors"
                   >
                     GitHub
                   </a>
