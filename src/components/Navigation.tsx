@@ -11,15 +11,15 @@ export default function Navigation(_props: NavigationProps) {
       aria-label="Main navigation"
     >
       <div className="max-w-7xl mx-auto py-3">
-        <div className="flex items-center justify-between">
-          <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4">
+        <div className="flex items-center justify-between gap-4">
+          <div className="min-w-0 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4">
             <span className="text-base sm:text-lg md:text-xl lg:text-2xl font-bold">{personalInfo.name}</span>
-            <span className="text-sm sm:text-base md:text-lg lg:text-xl font-semibold text-muted-foreground">{personalInfo.title}</span>
+            <span className="text-xs sm:text-base md:text-lg lg:text-xl font-semibold text-muted-foreground leading-tight">{personalInfo.title}</span>
           </div>
 
           <a
             href="#contact"
-            className="text-base sm:text-lg md:text-xl lg:text-2xl font-semibold hover:text-muted-foreground transition-colors"
+            className="shrink-0 text-base sm:text-lg md:text-xl lg:text-2xl font-semibold hover:text-muted-foreground transition-colors"
           >
             Contact
           </a>

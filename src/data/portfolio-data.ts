@@ -20,16 +20,68 @@ import charlieScreenshotAsset from "@/assets/charlie-chocolate-screenshot.png.as
 
 export const personalInfo: PersonalInfo = {
   name: "Mandy Shin",
-  title: "Data Analyst",
+  title: "E-commerce Data Engineer",
+  subtitle: "Backend Engineering · Data Engineering · Retail & E-commerce Data",
   location: { city: "Vancouver, BC", country: "Canada" },
   website: "github.com/smmhk",
   email: "smmhk21@gmail.com",
   avatar: avatarAsset.url,
-  bio: "I'm a data-focused professional with a background in statistics, data science, and backend development. I combine hands-on experience with Python, SQL, and data analysis with a strong understanding of technology and business operations. I enjoy turning complex data into clear, actionable insights that support better decisions and solve real-world problems.",
-  skills: "Python, SQL, Pandas, NumPy, Statistical Analysis, Data Visualization, Tableau, Microsoft Excel, PostgreSQL, BigQuery, scikit-learn, Git, GitHub, REST API",
+  bio: "Data-focused engineer with 5+ years of experience developing and maintaining e-commerce backend systems, supported by a Statistics background and hands-on data analytics training. Experienced with Python, SQL, PostgreSQL, BigQuery, REST APIs, and transactional e-commerce systems. Built an end-to-end omnichannel retail data platform integrating e-commerce and POS data through API-based ingestion, transformation, cloud storage, data modeling, and analytics. Interested in Data Engineering and Analytics Engineering opportunities within e-commerce and retail.",
+  careerHighlights: [
+    "5+ years E-commerce Backend Development",
+    "Data Engineering",
+    "Python & SQL",
+    "PostgreSQL & BigQuery",
+    "REST API Integration",
+    "Omnichannel Retail Data",
+  ],
 };
 
+export const skillGroups = [
+  {
+    category: "Data Engineering",
+    skills: ["Python", "SQL", "Pandas", "ETL / ELT", "Data Transformation", "Data Modeling", "Data Validation"],
+  },
+  {
+    category: "Cloud & Databases",
+    skills: ["GCP", "BigQuery", "PostgreSQL"],
+  },
+  {
+    category: "Data Integration",
+    skills: ["REST APIs", "JSON", "Source-to-Target Mapping", "API-based Data Ingestion"],
+  },
+  {
+    category: "Backend Engineering",
+    skills: ["Java", "Spring Boot", "JPA"],
+  },
+  {
+    category: "Analytics & Visualization",
+    skills: ["Tableau", "Matplotlib", "Excel", "Statistical Analysis"],
+  },
+  {
+    category: "Development Tools",
+    skills: ["Git", "GitHub", "JIRA", "Redmine"],
+  },
+];
+
 export const experience: Experience[] = [
+  {
+    id: "exp-3",
+    company: "Uzen",
+    role: "Back-end Developer",
+    location: "Seoul, South Korea",
+    startDate: "2017-10",
+    endDate: "2023-02",
+    description: "Five years working directly with production e-commerce systems, transactional data, relational databases, and API integrations.",
+    highlights: [
+      "Developed and maintained backend services for AmorePacific’s e-commerce platform from initial development through production operations using Java, Spring Boot, JPA, PostgreSQL, and REST APIs.",
+      "Worked with production e-commerce systems and transactional data across backend services, relational databases, and API integrations.",
+      "Supported ongoing platform operations and system enhancements, gaining hands-on experience with application data flows, database-backed systems, and production troubleshooting.",
+    ],
+    bridge: "This foundation in e-commerce data flows, databases, and APIs now directly supports my Data Engineering direction.",
+    emphasis: "primary",
+    current: false,
+  },
   {
     id: "exp-1",
     company: "CICCC",
@@ -37,7 +89,12 @@ export const experience: Experience[] = [
     location: "Vancouver, BC",
     startDate: "2024-04",
     endDate: "2025-10",
-    description: "Gained hands-on experience working on diverse data science projects, using Python, Pandas, NumPy, Matplotlib, and Seaborn to clean, analyze, and visualize datasets. Developed practical skills in data preprocessing, exploratory data analysis, statistical analysis, and reporting.",
+    description: "Applied Python-based data preparation and analysis skills to structured datasets.",
+    highlights: [
+      "Worked with structured datasets using Python, Pandas, NumPy, and data analysis tools for cleaning, transformation, exploratory analysis, and reporting.",
+      "Developed hands-on experience with data preprocessing, validation, statistical analysis, and preparing datasets for downstream analysis.",
+    ],
+    emphasis: "standard",
     current: false,
   },
   {
@@ -47,17 +104,12 @@ export const experience: Experience[] = [
     location: "Vancouver, BC",
     startDate: "2024-01",
     endDate: "2026-06",
-    description: "Managed daily restaurant operations, including inventory control, sales tracking, scheduling, and customer service, while supervising and training employees. Used operational and sales information to improve inventory management, streamline processes, and support overall store performance.",
-    current: false,
-  },
-  {
-    id: "exp-3",
-    company: "Uzen",
-    role: "Back-end Developer",
-    location: "Seoul, South Korea",
-    startDate: "2017-10",
-    endDate: "2023-02",
-    description: "Developed and maintained the Amorepacific e-commerce platform from initial development through ongoing operations. Built scalable backend services using Java, Spring Boot, JPA, PostgreSQL, and REST APIs, with a focus on system performance and user experience.",
+    description: "Built practical knowledge of physical retail operations that complements my e-commerce and omnichannel data experience.",
+    highlights: [
+      "Managed day-to-day retail operations including inventory control, sales tracking, scheduling, customer service, and employee training.",
+      "Used store-level operational and sales information to support inventory decisions and improve daily operations.",
+    ],
+    emphasis: "supporting",
     current: false,
   },
 ];
@@ -71,26 +123,34 @@ export const projects: Project[] = [
     id: "proj-6",
     name: "Omnichannel Retail Data Platform — Charlie's Chocolate Factory",
     description:
-      "Developing an end-to-end omnichannel retail data platform inspired by Purdys Chocolatier, integrating simulated e-commerce and POS data with Square to create a unified data workflow. Using Python and Pandas to clean and transform product data, map source fields to Square Catalog API structures, generate JSON payloads, validate API responses, and store Square object IDs for future data synchronization.",
-    techStack: ["Python", "Pandas", "Square API", "REST API", "JSON", "Data Integration"],
+      "Built an end-to-end omnichannel retail data platform integrating simulated e-commerce and multi-store POS data with Square to create a unified retail data workflow.",
+    highlights: [
+      "Developed Python and Pandas ETL workflows to ingest, validate, clean, and transform product, customer, order, payment, store, and loyalty data.",
+      "Designed source-to-target mappings and transformed source records into Square API-compatible JSON payloads for API-based data integration.",
+      "Implemented API response validation and source-to-Square object ID mappings to support reliable synchronization and prevent duplicate records.",
+      "Built a cloud-based data pipeline using GCP and BigQuery to centralize transactional retail data for downstream transformation and analytics.",
+      "Designed analytical data models to support product, customer, channel, store, inventory, and regional demand analysis across online and physical retail channels.",
+    ],
+    pipeline: ["E-commerce / POS", "Python & Pandas", "Square API", "GCP", "BigQuery", "Analytics"],
+    techStack: ["Python", "Pandas", "ETL", "Square API", "GCP", "BigQuery", "REST API", "JSON", "Data Modeling"],
     liveUrl: "https://choco-magic-shop.lovable.app/",
     githubUrl: "https://github.com/smmhk/chocolate-commerce-data-platform",
     imageUrl: charlieScreenshotAsset.url,
     status: "active",
-    category: "Personal Project | In Progress",
+    category: "Personal Project",
     featured: true,
   },
   {
     id: "proj-5",
     name: "Mancouver — Tennis Meetup & Reservation Web Application",
     description:
-      "Created a tennis meetup and reservation web application using Lovable, with features for hosting and joining sessions, court selection, participant management, and session reminders. I integrated the AI-generated codebase with GitHub and ran it in my local development environment to explore the React/TypeScript project structure, understand the application logic and data flow, and make minor code modifications. This project gave me hands-on experience with AI-assisted development, Supabase, database-backed web applications, and Git-based development workflows.",
+      "Built an AI-assisted database-backed web application for organizing tennis sessions, participant management, court selection, reminders, and user interactions using Lovable, Supabase, React/TypeScript, and GitHub.",
     techStack: ["Lovable", "React", "TypeScript", "Supabase", "GitHub", "AI-Assisted Development"],
     liveUrl: "https://mancouvertennis.live/home",
     githubUrl: "https://github.com/smmhk/mancouver",
     status: "active",
     category: "Personal Project | AI-Assisted Development",
-    featured: true,
+    featured: false,
   },
   {
     id: "proj-4",
@@ -109,6 +169,7 @@ export const projects: Project[] = [
     techStack: ["Python", "Pandas", "Matplotlib", "MVC"],
     githubUrl: "https://github.com/smmhk",
     status: "active",
+    additional: true,
   },
   {
     id: "proj-2",
@@ -118,6 +179,7 @@ export const projects: Project[] = [
     techStack: ["Python", "Pandas", "SciPy", "NumPy", "Seaborn", "Matplotlib"],
     githubUrl: "https://github.com/smmhk",
     status: "active",
+    additional: true,
   },
   {
     id: "proj-3",
@@ -127,6 +189,7 @@ export const projects: Project[] = [
     techStack: ["Python", "Pandas", "NumPy", "Matplotlib", "Jupyter Notebook"],
     githubUrl: "https://github.com/smmhk",
     status: "active",
+    additional: true,
   },
 ];
 
@@ -138,7 +201,8 @@ export const education: Education[] = [
     field: "Statistics",
     startYear: "2012",
     endYear: "2016",
-    location: "South Korea",
+    location: "Seoul, South Korea",
+    credentialType: "Education",
   },
   {
     id: "edu-2",
@@ -148,6 +212,7 @@ export const education: Education[] = [
     startYear: "2024",
     endYear: "2025",
     location: "Vancouver, BC",
+    credentialType: "Education",
   },
   {
     id: "edu-3",
@@ -157,6 +222,7 @@ export const education: Education[] = [
     startYear: "2023",
     endYear: "2023",
     location: "Vancouver, BC",
+    credentialType: "Certification",
   },
 ];
 

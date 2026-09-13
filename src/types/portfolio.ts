@@ -6,12 +6,18 @@
 export interface PersonalInfo {
   name: string;
   title: string;
+  subtitle: string;
   location: { city: string; country: string };
   website: string;
   email: string;
   avatar: string;
   bio: string;
-  skills: string;
+  careerHighlights: string[];
+}
+
+export interface SkillGroup {
+  category: string;
+  skills: string[];
 }
 
 export interface Experience {
@@ -22,6 +28,9 @@ export interface Experience {
   startDate: string;
   endDate: string | null;
   description: string;
+  highlights: string[];
+  bridge?: string;
+  emphasis?: "primary" | "standard" | "supporting";
   media?: string;
   current: boolean;
 }
@@ -60,6 +69,9 @@ export interface Project {
   status: "active" | "archived";
   category?: string;
   featured?: boolean;
+  highlights?: string[];
+  pipeline?: string[];
+  additional?: boolean;
 }
 
 export interface Education {
@@ -70,6 +82,7 @@ export interface Education {
   startYear: string;
   endYear: string;
   location: string;
+  credentialType: "Education" | "Certification";
   details?: string;
 }
 
