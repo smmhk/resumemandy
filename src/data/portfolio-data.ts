@@ -160,7 +160,6 @@ export const projects: Project[] = [
     techStack: ["Excel", "Tableau", "Statistical Analysis", "Data Visualization"],
     githubUrl: "https://github.com/smmhk",
     status: "active",
-    additional: true,
   },
   {
     id: "proj-1",
@@ -190,6 +189,7 @@ export const projects: Project[] = [
     techStack: ["Python", "Pandas", "NumPy", "Matplotlib", "Jupyter Notebook"],
     githubUrl: "https://github.com/smmhk",
     status: "active",
+    additional: true,
   },
 ];
 
