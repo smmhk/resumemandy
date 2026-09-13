@@ -1,4 +1,4 @@
-import { personalInfo } from "@/data/portfolio-data";
+import { personalInfo, socialLinks } from "@/data/portfolio-data";
 
 /**
  * ContactSection Component
@@ -41,6 +41,20 @@ export default function ContactSection() {
                 {personalInfo.website}
               </a>
             )}
+
+            <div className="flex flex-wrap gap-x-6 gap-y-3 pt-3">
+              {socialLinks.map((link) => (
+                <a
+                  key={link.platform}
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-small underline underline-offset-4"
+                >
+                  {link.platform}
+                </a>
+              ))}
+            </div>
           </div>
         </div>
       </div>

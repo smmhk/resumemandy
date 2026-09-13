@@ -11,8 +11,9 @@ export default function WorkSection() {
     <SplitSection title="Experience" id="work">
       <div className="space-y-16 md:space-y-20">
         {experience.map((job, index) => {
-          const startYear = format(new Date(job.startDate), "yyyy");
-          const endYear = job.endDate ? format(new Date(job.endDate), "yyyy") : "Present";
+          const formatMonth = (date: string) => format(new Date(`${date}-01T12:00:00`), "MMM yyyy");
+          const startDate = formatMonth(job.startDate);
+          const endDate = job.endDate ? formatMonth(job.endDate) : "Present";
           
           return (
             <div key={job.id}>
@@ -24,7 +25,7 @@ export default function WorkSection() {
                 </h3>
                   {job.emphasis === "primary" && <span className="text-tiny border border-foreground/20 px-3 py-1">Core technical experience</span>}
                 </div>
-                <p className="text-small">{job.location} · {startYear}–{endYear}</p>
+                <p className="text-small">{job.location} · {startDate}–{endDate}</p>
                 <p className="text-body leading-relaxed mt-6">
                   {job.description}
                 </p>

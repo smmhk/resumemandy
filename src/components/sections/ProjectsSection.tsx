@@ -72,7 +72,7 @@ export default function ProjectsSection() {
                         className="relative min-h-20 flex items-center justify-center text-center text-tiny px-3 py-4 border-r border-b border-foreground/20"
                       >
                         {step}
-                        {stepIndex < project.pipeline!.length - 1 && (
+                        {stepIndex < project.pipeline.length - 1 && (
                           <span aria-hidden="true" className="hidden lg:block absolute -right-2 z-10 bg-background px-1">→</span>
                         )}
                       </li>
