@@ -13,8 +13,9 @@ export default function HeaderSection() {
   return (
     <section className="flex items-center justify-center px-8 md:px-16 lg:px-24 pt-24 pb-20 md:pt-28 md:pb-24">
       <div className="w-full max-w-7xl">
-        <div className="text-center mb-16 md:mb-20">
-          <p className="text-tiny tracking-widest">{personalInfo.title}</p>
+        <div className="text-center mb-12 md:mb-16">
+          <p className="text-large">{personalInfo.title}</p>
+          <p className="text-tiny mt-3">{personalInfo.subtitle}</p>
         </div>
         
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16 items-center">
@@ -35,8 +36,10 @@ export default function HeaderSection() {
           </div>
         </div>
         
-        <div className="text-center mt-16 md:mt-20">
-          <p className="text-small">{currentYear}</p>
+        <div className="text-center mt-12 md:mt-16 space-y-3">
+          <p className="text-large">5+ Years E-commerce Backend Experience</p>
+          <p className="text-tiny">Data Engineering · API Integration · Omnichannel Retail Data</p>
+          <p className="text-small pt-3">{currentYear}</p>
         </div>
       </div>
     </section>
