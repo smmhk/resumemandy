@@ -4,7 +4,7 @@ type AssetPointer = { url: string };
 
 // Eagerly collect all slide asset pointers and sort them by page number.
 const slideModules = import.meta.glob<{ default: AssetPointer }>(
-  "@/assets/entrepreneurship-slides/*.asset.json",
+  "../assets/entrepreneurship-slides/*.asset.json",
   { eager: true }
 );
 
