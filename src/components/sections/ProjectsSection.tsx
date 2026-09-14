@@ -44,7 +44,7 @@ export default function ProjectsSection() {
 
               {project.imageUrl && (
                 <a
-                  href={project.liveUrl || project.imageUrl}
+                  href={project.liveUrls?.[0]?.url || project.liveUrl || project.imageUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block mt-6 overflow-hidden border border-foreground/15"
