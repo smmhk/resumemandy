@@ -64,6 +64,7 @@ export interface Project {
   description: string;
   techStack: string[];
   liveUrl?: string;
+  liveUrls?: { label: string; url: string }[];
   githubUrl?: string;
   imageUrl?: string;
   status: "active" | "archived";
