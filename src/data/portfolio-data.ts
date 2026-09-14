@@ -123,7 +123,7 @@ export const projects: Project[] = [
     id: "proj-6",
     name: "Omnichannel Retail Data Platform — Charlie's Chocolate Factory",
     description:
-      "Built an end-to-end omnichannel retail data platform integrating simulated e-commerce and multi-store POS data with Square to create a unified retail data workflow.",
+      "An end-to-end omnichannel retail data pipeline project that simulates both online e-commerce and physical-store POS transactions. The two applications act as separate retail data sources, generating product, customer, order, payment, and loyalty data for integration into a unified data engineering workflow. The project focuses on API-based data integration, transformation, synchronization, and building a foundation for downstream analytics.",
     highlights: [
       "Developed Python and Pandas ETL workflows to ingest, validate, clean, and transform product, customer, order, payment, store, and loyalty data.",
       "Designed source-to-target mappings and transformed source records into Square API-compatible JSON payloads for API-based data integration.",
@@ -133,11 +133,14 @@ export const projects: Project[] = [
     ],
     pipeline: ["E-commerce / POS", "Python & Pandas", "Square API", "GCP", "BigQuery", "Analytics"],
     techStack: ["Python", "Pandas", "ETL", "Square API", "GCP", "BigQuery", "REST API", "JSON", "Data Modeling"],
-    liveUrl: "https://choco-magic-shop.lovable.app/",
+    liveUrls: [
+      { label: "Online Store", url: "https://chocoflavor.dev/" },
+      { label: "POS System", url: "https://chocoflavor.dev/pos" },
+    ],
     githubUrl: "https://github.com/smmhk/chocolate-commerce-data-platform",
     imageUrl: charlieScreenshotAsset.url,
     status: "active",
-    category: "Personal Project",
+    category: "Personal Project | In Progress",
     featured: true,
   },
   {
