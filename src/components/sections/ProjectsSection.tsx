@@ -101,7 +101,12 @@ export default function ProjectsSection() {
               </div>
 
               <div className="flex flex-wrap gap-4 mt-6">
-                {project.liveUrl && (
+                {project.liveUrls?.map((link) => (
+                  <Button key={link.label} asChild variant="outline" className="rounded-none border-foreground/20 bg-transparent text-small font-normal">
+                    <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
+                  </Button>
+                ))}
+                {project.liveUrl && !project.liveUrls && (
                   <Button asChild variant="outline" className="rounded-none border-foreground/20 bg-transparent text-small font-normal">
                     <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">Live Site</a>
                   </Button>
