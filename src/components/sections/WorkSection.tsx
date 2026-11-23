@@ -25,7 +25,7 @@ export default function WorkSection() {
                 </h3>
                   {job.emphasis === "primary" && <span className="text-tiny border border-foreground/20 px-3 py-1">Core technical experience</span>}
                 </div>
-                <p className="text-small">{job.location} · {startDate}–{endDate}</p>
+                <p className="text-small">{job.location} · {startDate} – {endDate}</p>
                 <p className="text-body leading-relaxed mt-6">
                   {job.description}
                 </p>

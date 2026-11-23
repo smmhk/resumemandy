@@ -9,20 +9,19 @@ import { Button } from "@/components/ui/button";
  * ProjectsSection Component
  * Split layout displaying project work
  */
-export default function ProjectsSection() {
-  const primaryProjects = projects.filter((project) => !project.additional);
-  const additionalProjects = projects.filter((project) => project.additional);
+export default function ProjectsSection({ featuredOnly = false }: { featuredOnly?: boolean }) {
+  const primaryProjects = projects.filter((project) => !project.additional && Boolean(project.featured) === featuredOnly);
+  const additionalProjects = featuredOnly ? [] : projects.filter((project) => project.additional);
 
   return (
-    <SplitSection title="Projects" id="projects">
+    <SplitSection title={featuredOnly ? "Featured Project" : "Other Projects"} id={featuredOnly ? "projects" : "other-projects"}>
       <div className="space-y-16 md:space-y-20">
         {primaryProjects.map((project, index) => (
           <div key={project.id}>
             {index > 0 && <hr className="border-t border-foreground/15 mb-16 md:mb-20" />}
             <div
               className={`
-                space-y-3
-                ${project.featured ? "p-6 md:p-8 -mx-6 md:-mx-8 border-y md:border border-foreground/20 bg-foreground/[0.02]" : ""}
+                space-y-3 min-w-0
               `}
             >
               <div className="flex flex-wrap items-start justify-between gap-3">
@@ -63,17 +62,17 @@ export default function ProjectsSection() {
               </p>
 
               {project.pipeline && (
-                <div className="mt-8" aria-label="Omnichannel retail data pipeline">
+                <div className="mt-8" aria-label="Implemented online analytics workflow">
                   <p className="text-tiny mb-4">Data flow</p>
-                  <ol className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 border-l border-t border-foreground/20">
+                  <ol className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 border-l border-t border-foreground/20">
                     {project.pipeline.map((step, stepIndex) => (
                       <li
                         key={step}
                         className="relative min-h-20 flex items-center justify-center text-center text-tiny px-3 py-4 border-r border-b border-foreground/20"
                       >
-                        {step}
+                        <span>{stepIndex + 1}. {step}</span>
                         {stepIndex < (project.pipeline?.length ?? 0) - 1 && (
-                          <span aria-hidden="true" className="hidden lg:block absolute -right-2 z-10 bg-background px-1">→</span>
+                          <span aria-hidden="true" className="absolute -bottom-3 left-1/2 z-10 bg-background px-1 sm:bottom-auto sm:left-auto sm:-right-2"><span className="sm:hidden">↓</span><span className="hidden sm:inline">→</span></span>
                         )}
                       </li>
                     ))}
@@ -101,6 +100,16 @@ export default function ProjectsSection() {
               </div>
 
               <div className="flex flex-wrap gap-4 mt-6">
+                {project.portfolioUrl && (
+                  <Button asChild className="rounded-none text-small font-normal max-w-full h-auto min-h-10 whitespace-normal text-center">
+                    <a href={project.portfolioUrl} target="_blank" rel="noopener noreferrer">View Project Portfolio</a>
+                  </Button>
+                )}
+                {project.dashboardUrl && (
+                  <Button asChild variant="outline" className="rounded-none border-foreground/20 bg-transparent text-small font-normal">
+                    <a href={project.dashboardUrl} target="_blank" rel="noopener noreferrer">Live Dashboard</a>
+                  </Button>
+                )}
                 {project.liveUrls?.map((link) => (
                   <Button key={link.label} asChild variant="outline" className="rounded-none border-foreground/20 bg-transparent text-small font-normal">
                     <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>

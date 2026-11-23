@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { Button } from "@/components/ui/button";
 
 export interface GalleryImage {
   label: string;
@@ -11,6 +12,7 @@ interface ImageGalleryProps {
   caption?: string;
   /** Tailwind aspect class for thumbnails, e.g. "aspect-video" */
   thumbAspect?: string;
+  initialVisibleCount?: number;
 }
 
 /**
@@ -22,8 +24,11 @@ export default function ImageGallery({
   images,
   caption,
   thumbAspect = "aspect-video",
+  initialVisibleCount,
 }: ImageGalleryProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [expanded, setExpanded] = useState(false);
+  const visibleImages = expanded || initialVisibleCount === undefined ? images : images.slice(0, initialVisibleCount);
 
   const close = useCallback(() => setOpenIndex(null), []);
   const prev = useCallback(
@@ -56,7 +61,7 @@ export default function ImageGallery({
       <p className="text-tiny mb-4">{caption ?? `${images.length} images — click to enlarge`}</p>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-        {images.map((image, i) => (
+        {visibleImages.map((image, i) => (
           <button
             key={image.label}
             type="button"
@@ -76,6 +81,17 @@ export default function ImageGallery({
           </button>
         ))}
       </div>
+
+      {initialVisibleCount !== undefined && images.length > initialVisibleCount && (
+        <Button
+          variant="outline"
+          className="mt-5 rounded-none border-foreground/20 bg-transparent text-small font-normal"
+          aria-expanded={expanded}
+          onClick={() => setExpanded((value) => !value)}
+        >
+          {expanded ? "Show First 3 Slides" : `View All ${images.length} Slides`}
+        </Button>
+      )}
 
       {openIndex !== null && (
         <div

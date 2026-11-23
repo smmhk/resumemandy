@@ -30,7 +30,8 @@ export default function SlideGallery({ title }: SlideGalleryProps) {
     <ImageGallery
       title={title}
       images={slides}
-      caption={`${slides.length} slides — click to enlarge`}
+      caption={`${slides.length} slides`}
+      initialVisibleCount={3}
     />
   );
 }

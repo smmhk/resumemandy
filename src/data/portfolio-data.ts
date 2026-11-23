@@ -26,7 +26,7 @@ export const personalInfo: PersonalInfo = {
   website: "github.com/smmhk",
   email: "smmhk21@gmail.com",
   avatar: avatarAsset.url,
-  bio: "Data-focused engineer with 5+ years of experience developing and maintaining e-commerce backend systems, supported by a Statistics background and hands-on data analytics training. Experienced with Python, SQL, PostgreSQL, BigQuery, REST APIs, and transactional e-commerce systems. Built an end-to-end omnichannel retail data platform integrating e-commerce and POS data through API-based ingestion, transformation, cloud storage, data modeling, and analytics. Interested in Data Engineering and Analytics Engineering opportunities within e-commerce and retail.",
+  bio: "I’m a data-focused engineer with over five years of experience building and maintaining e-commerce backend systems for AmorePacific, along with a degree in Statistics. My background in transactional systems, relational databases, and API integrations informs how I build data pipelines today. For Chocolate Commerce, I built an end-to-end online order pipeline and published an interactive sales dashboard. I’m now extending the analytics workflow to include in-store POS orders.",
   careerHighlights: [
     "5+ years E-commerce Backend Development",
     "Data Engineering",
@@ -40,11 +40,11 @@ export const personalInfo: PersonalInfo = {
 export const skillGroups = [
   {
     category: "Data Engineering",
-    skills: ["Python", "SQL", "Pandas", "ETL / ELT", "Data Transformation", "Data Modeling", "Data Validation"],
+    skills: ["Python", "SQL", "Pandas", "ETL / ELT", "Data Transformation", "Data Modeling", "Data Validation", "Kestra", "dbt"],
   },
   {
     category: "Cloud & Databases",
-    skills: ["GCP", "BigQuery", "PostgreSQL"],
+    skills: ["GCP", "BigQuery", "PostgreSQL", "Google Cloud Storage"],
   },
   {
     category: "Data Integration",
@@ -56,7 +56,7 @@ export const skillGroups = [
   },
   {
     category: "Analytics & Visualization",
-    skills: ["Tableau", "Matplotlib", "Excel", "Statistical Analysis"],
+    skills: ["Tableau", "Matplotlib", "Excel", "Statistical Analysis", "Google Data Studio"],
   },
   {
     category: "Development Tools",
@@ -121,18 +121,19 @@ export const speaking: Speaking[] = [];
 export const projects: Project[] = [
   {
     id: "proj-6",
-    name: "Omnichannel Retail Data Platform — Charlie's Chocolate Factory",
+    name: "Omnichannel Retail Data Platform — Charlie’s Chocolate Factory",
     description:
-      "An end-to-end omnichannel retail data pipeline project that simulates both online e-commerce and physical-store POS transactions. The two applications act as separate retail data sources, generating product, customer, order, payment, and loyalty data for integration into a unified data engineering workflow. The project focuses on API-based data integration, transformation, synchronization, and building a foundation for downstream analytics.",
+      "Built an end-to-end data pipeline for simulated online orders using Python, Kestra, PostgreSQL, Google Cloud Storage, and BigQuery. Modeled daily sales and product performance in dbt and published an interactive dashboard in Google Data Studio. The project also includes an in-store POS demo, with combined online and POS analytics in progress.",
     highlights: [
-      "Developed Python and Pandas ETL workflows to ingest, validate, clean, and transform product, customer, order, payment, store, and loyalty data.",
-      "Designed source-to-target mappings and transformed source records into Square API-compatible JSON payloads for API-based data integration.",
-      "Implemented API response validation and source-to-Square object ID mappings to support reliable synchronization and prevent duplicate records.",
-      "Built a cloud-based data pipeline using GCP and BigQuery to centralize transactional retail data for downstream transformation and analytics.",
-      "Designed analytical data models to support product, customer, channel, store, inventory, and regional demand analysis across online and physical retail channels.",
+      "Orchestrated online order ingestion with Kestra and Python, staged data in PostgreSQL, and loaded it into BigQuery via Google Cloud Storage.",
+      "Built dbt models for daily online sales and product performance, including order counts, order amounts, and units sold by product.",
+      "Published an interactive Data Studio dashboard for exploring monthly online sales trends and best-selling products.",
+      "Mapped source records to Square API payloads and validated API responses as part of the retail integration work.",
     ],
-    pipeline: ["E-commerce / POS", "Python & Pandas", "Square API", "GCP", "BigQuery", "Analytics"],
-    techStack: ["Python", "Pandas", "ETL", "Square API", "GCP", "BigQuery", "REST API", "JSON", "Data Modeling"],
+    pipeline: ["Online Store", "Kestra & Python", "PostgreSQL", "Google Cloud Storage", "BigQuery", "dbt", "Data Studio"],
+    techStack: ["Python", "SQL", "Kestra", "PostgreSQL", "Google Cloud Storage", "BigQuery", "dbt", "Data Studio", "Square API"],
+    portfolioUrl: "https://chocolate-commerce-v0-1-en.vercel.app/",
+    dashboardUrl: "https://datastudio.google.com/s/oscBmjlO6JM",
     liveUrls: [
       { label: "Online Store", url: "https://chocoflavor.dev/" },
       { label: "POS System", url: "https://chocoflavor.dev/pos" },
@@ -140,7 +141,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/smmhk/chocolate-commerce-data-platform",
     imageUrl: charlieScreenshotAsset.url,
     status: "active",
-    category: "Personal Project | In Progress",
+    category: "Online Analytics Live · POS Integration in Progress",
     featured: true,
   },
   {

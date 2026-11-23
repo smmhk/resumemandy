@@ -16,9 +16,10 @@ export default function Index() {
       <Navigation />
       <HeaderSection />
       <AboutSection />
+      <ProjectsSection featuredOnly />
+      <WorkSection />
       <ProjectsSection />
       <SkillsSection />
-      <WorkSection />
       <EducationSection />
       <ContactSection />
     </Layout>
