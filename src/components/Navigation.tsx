@@ -17,12 +17,21 @@ export default function Navigation(_props: NavigationProps) {
             <span className="text-xs sm:text-base md:text-lg lg:text-xl font-semibold text-muted-foreground leading-tight">{personalInfo.title}</span>
           </div>
 
-          <a
-            href="#contact"
-            className="shrink-0 text-base sm:text-lg md:text-xl lg:text-2xl font-semibold hover:text-muted-foreground transition-colors"
-          >
-            Contact
-          </a>
+          <div className="shrink-0 flex flex-col items-end sm:flex-row sm:items-center gap-1 sm:gap-6">
+            {[
+              { href: "#projects", label: "Featured Project" },
+              { href: "#work", label: "Experience" },
+              { href: "#contact", label: "Contact" },
+            ].map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="text-sm sm:text-base md:text-lg lg:text-xl font-semibold whitespace-nowrap hover:text-muted-foreground transition-colors"
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </nav>

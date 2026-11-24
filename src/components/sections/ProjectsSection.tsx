@@ -101,7 +101,7 @@ export default function ProjectsSection({ featuredOnly = false }: { featuredOnly
 
               <div className="flex flex-wrap gap-4 mt-6">
                 {project.portfolioUrl && (
-                  <Button asChild className="rounded-none text-small font-normal max-w-full h-auto min-h-10 whitespace-normal text-center">
+                  <Button asChild className="rounded-none text-small font-normal max-w-full h-auto min-h-10 whitespace-normal text-center bg-primary !text-primary-foreground hover:bg-primary/85 hover:!text-primary-foreground focus-visible:!text-primary-foreground focus-visible:ring-foreground">
                     <a href={project.portfolioUrl} target="_blank" rel="noopener noreferrer">View Project Portfolio</a>
                   </Button>
                 )}

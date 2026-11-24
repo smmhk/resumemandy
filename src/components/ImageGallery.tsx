@@ -89,7 +89,7 @@ export default function ImageGallery({
           aria-expanded={expanded}
           onClick={() => setExpanded((value) => !value)}
         >
-          {expanded ? "Show First 3 Slides" : `View All ${images.length} Slides`}
+          {expanded ? "Show Fewer Slides" : `View All ${images.length} Slides`}
         </Button>
       )}
 
