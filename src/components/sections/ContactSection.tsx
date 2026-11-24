@@ -6,9 +6,9 @@ import { personalInfo, socialLinks } from "@/data/portfolio-data";
  */
 export default function ContactSection() {
   return (
-    <section id="contact" className="flex items-center px-8 md:px-16 lg:px-24 py-20 md:py-24">
+    <section id="contact" className="flex items-center px-6 md:px-12 py-14 md:py-20">
       <div className="w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.5fr] gap-12 lg:gap-32 items-center">
-        <div className="flex items-center justify-center lg:justify-end lg:pr-16 lg:border-r border-foreground/15">
+        <div className="flex items-center justify-center lg:justify-end lg:pr-16 lg:border-r border-border">
           <h2 className="text-section">Contact</h2>
         </div>
         
@@ -18,7 +18,7 @@ export default function ContactSection() {
               <img 
                 src={personalInfo.avatar} 
                 alt={personalInfo.name}
-                className="w-36 h-48 md:w-40 md:h-52 object-cover rounded-t-[5rem]"
+                className="w-36 h-48 md:w-40 md:h-52 object-cover rounded-sm border border-border"
               />
             </div>
             

@@ -10,7 +10,7 @@ export default function EducationSection() {
       <div className="space-y-16 md:space-y-20">
         {educationItems.map((edu, index) => (
           <div key={edu.id}>
-            {index > 0 && <hr className="border-t border-foreground/15 mb-16 md:mb-20" />}
+            {index > 0 && <hr className="border-t border-border mb-16 md:mb-20" />}
             <div className="space-y-3">
               <p className="text-large leading-tight">
                 {edu.degree}
@@ -24,7 +24,7 @@ export default function EducationSection() {
           </div>
         ))}
         {certifications.length > 0 && (
-          <div className="pt-4 border-t border-foreground/15 space-y-8">
+          <div className="pt-4 border-t border-border space-y-8">
             <h3 className="text-large">Certification</h3>
             {certifications.map((credential) => (
               <div key={credential.id} className="space-y-3">

@@ -16,7 +16,7 @@ export default function SkillsSection() {
               {group.skills.map((skill) => (
                 <div
                   key={skill}
-                  className="text-small min-h-16 flex items-center py-3 px-4 border border-foreground/15 hover:border-foreground/30 transition-colors"
+                  className="text-small min-h-16 flex items-center py-3 px-4 border border-border hover:border-foreground/30 transition-colors"
                 >
                   {skill}
                 </div>

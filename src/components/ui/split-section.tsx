@@ -22,15 +22,15 @@ export default function SplitSection({
     <section 
       id={id}
       className={cn(
-        "flex items-center px-8 md:px-16 lg:px-24 py-20 md:py-24",
+        "flex items-center px-6 md:px-12 py-14 md:py-20",
         className
       )}
     >
-      <div className="w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-[1fr_2fr] lg:grid-cols-[1fr_1.5fr] gap-12 md:gap-24 lg:gap-32 items-start">
-        <div className="md:text-left flex items-start md:sticky md:top-32">
+      <div className="w-full max-w-5xl mx-auto border-t border-border pt-10 md:pt-14 grid grid-cols-1 md:grid-cols-[1fr_2.6fr] gap-8 md:gap-16 items-start min-w-0">
+        <div className="md:text-left flex items-start md:sticky md:top-28">
           <h2 className="text-section">{title}</h2>
         </div>
-        <div>
+        <div className="min-w-0">
           {children}
         </div>
       </div>

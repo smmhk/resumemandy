@@ -31,7 +31,7 @@ export default function BackToTop() {
       onClick={scrollToTop}
       size="lg"
       className={cn(
-        "fixed bottom-8 right-8 rounded-full w-12 h-12 p-0 shadow-lg transition-all duration-300 z-40",
+        "fixed bottom-8 right-8 rounded-sm w-11 h-11 p-0 border border-foreground hover:bg-background hover:text-foreground transition-all duration-300 z-40",
         isVisible
           ? "opacity-100 translate-y-0"
           : "opacity-0 translate-y-10 pointer-events-none"

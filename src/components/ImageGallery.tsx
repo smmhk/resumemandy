@@ -66,7 +66,7 @@ export default function ImageGallery({
             key={image.label}
             type="button"
             onClick={() => setOpenIndex(i)}
-            className="group relative block w-full overflow-hidden border border-foreground/15 bg-background transition-colors hover:border-foreground/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-foreground"
+            className="group relative block w-full overflow-hidden border border-border bg-background transition-colors hover:border-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-foreground"
             aria-label={`Open ${image.label}`}
           >
             <img
@@ -75,7 +75,7 @@ export default function ImageGallery({
               loading="lazy"
               className={`w-full ${thumbAspect} object-cover object-top`}
             />
-            <span className="absolute bottom-1 right-1 text-tiny px-1.5 py-0.5 bg-background/85 border border-foreground/15">
+            <span className="absolute bottom-1 right-1 text-tiny px-1.5 py-0.5 bg-background/85 border border-border">
               {image.label}
             </span>
           </button>
@@ -85,7 +85,7 @@ export default function ImageGallery({
       {initialVisibleCount !== undefined && images.length > initialVisibleCount && (
         <Button
           variant="outline"
-          className="mt-5 rounded-none border-foreground/20 bg-transparent text-small font-normal"
+          className="mt-5 rounded-sm border-foreground bg-transparent text-foreground text-small font-medium hover:bg-foreground/5"
           aria-expanded={expanded}
           onClick={() => setExpanded((value) => !value)}
         >
@@ -121,7 +121,7 @@ export default function ImageGallery({
             <img
               src={images[openIndex].url}
               alt={`${title} — ${images[openIndex].label}`}
-              className="max-h-full max-w-full object-contain border border-foreground/15"
+              className="max-h-full max-w-full object-contain border border-border"
             />
           </div>
 

@@ -11,35 +11,35 @@ export default function HeaderSection() {
   const lastName = nameParts.slice(1).join(' ');
   
   return (
-    <section className="flex items-center justify-center px-8 md:px-16 lg:px-24 pt-24 pb-20 md:pt-28 md:pb-24">
-      <div className="w-full max-w-7xl">
-        <div className="text-center mb-12 md:mb-16">
+    <section className="flex items-center justify-center px-6 md:px-12 pt-32 pb-14 md:pt-36 md:pb-20">
+      <div className="w-full max-w-5xl">
+        <div className="text-center mb-8 md:mb-10">
           <p className="text-large">{personalInfo.title}</p>
           <p className="text-tiny mt-3">{personalInfo.subtitle}</p>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-10 items-center">
           <div className="text-center lg:text-right">
-            <h1 className="text-display lg:text-[9rem] leading-none font-light lg:font-normal">{firstName}</h1>
+            <h1 className="text-display leading-none">{firstName}</h1>
           </div>
 
           <div className="flex justify-center">
             <img
               src={personalInfo.avatar}
               alt={personalInfo.name}
-              className="w-full max-w-[20rem] md:max-w-[24rem] h-auto aspect-[3/4] object-cover rounded-t-[8rem]"
+              className="w-full max-w-[14rem] md:max-w-[16rem] h-auto aspect-[3/4] object-cover rounded-sm border border-border"
             />
           </div>
 
           <div className="text-center lg:text-left">
-            <h1 className="text-display lg:text-[9rem] leading-none font-light lg:font-normal">{lastName}</h1>
+            <h1 className="text-display leading-none">{lastName}</h1>
           </div>
         </div>
         
-        <div className="text-center mt-12 md:mt-16 space-y-3">
+        <div className="text-center mt-8 md:mt-10 space-y-2">
           <p className="text-large">5+ Years E-commerce Backend Experience</p>
           <p className="text-tiny">Data Engineering · API Integration · Omnichannel Retail Data</p>
-          <p className="text-small pt-3">{currentYear}</p>
+          <p className="text-tiny pt-2 text-muted-foreground">{currentYear}</p>
         </div>
       </div>
     </section>
