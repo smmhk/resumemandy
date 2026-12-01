@@ -133,7 +133,7 @@ export const projects: Project[] = [
     pipeline: ["Online Store", "Kestra & Python", "PostgreSQL", "Google Cloud Storage", "BigQuery", "dbt", "Data Studio"],
     techStack: ["Python", "SQL", "Kestra", "PostgreSQL", "Google Cloud Storage", "BigQuery", "dbt", "Data Studio", "Square API"],
     portfolioUrl: "https://chocolate-commerce-v0-1-en.vercel.app/",
-    dashboardUrl: "https://datastudio.google.com/s/oscBmjlO6JM",
+    dashboardUrl: "https://datastudio.google.com/s/nNd9QLthXrc",
     liveUrls: [
       { label: "Online Store", url: "https://chocoflavor.dev/" },
       { label: "POS System", url: "https://chocoflavor.dev/pos" },
