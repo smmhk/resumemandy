@@ -1,77 +1,38 @@
-# Welcome to your Lovable project
+# resumemandy
 
-## Project info
+A portfolio and résumé website. GitHub is the single source of truth. The site uses React, TypeScript, Vite, Tailwind CSS, and shadcn/ui.
 
-**URL**: https://lovable.dev/projects/6fd12b81-631e-49d3-83b3-86e8b3fab3ae
+## Local development
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/6fd12b81-631e-49d3-83b3-86e8b3fab3ae) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+Install Node.js and npm. Phase 2 was validated with Node.js 24.16.0 and npm 11.13.0. Use npm for dependency changes and review `package.json` and `package-lock.json` together.
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+git clone https://github.com/smmhk/resumemandy.git
+cd resumemandy
+npm ci
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Open `http://localhost:8080`. Vite provides hot module replacement. For a dev server bound to loopback only, use `npm run dev -- --host 127.0.0.1`.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Validation
 
-**Use GitHub Codespaces**
+```sh
+npm exec -- tsc --noEmit -p tsconfig.app.json
+npm exec -- tsc --noEmit -p tsconfig.node.json
+npm run lint
+npm run build
+npm run preview
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+`npm run build` writes production files to `dist/`. See [the Phase 2 migration report](docs/PHASE_02_MIGRATION_REPORT.md) for the ESLint baseline and verification results.
 
-## What technologies are used for this project?
+## Assets and repository history
 
-This project is built with:
+Store website images in `public/images/` and use root-relative `/images/…` URLs. Keep Entrepreneurship slides numbered 1–50. The initial three thumbnails and full lightbox sequence are part of the existing user experience.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+`.lovable/` and the legacy `src/assets/**/*.asset.json` pointers are retained as migration records. See [AGENTS.md](AGENTS.md) for development guidance. Hosting changes and deployment require explicit approval.
 
-## How can I deploy this project?
+## `tailwind-plus` folder
 
-Simply open [Lovable](https://lovable.dev/projects/6fd12b81-631e-49d3-83b3-86e8b3fab3ae) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
-
-# ./tailwind-plus folder:
-
-The tailwind-plus folder contains tailwind components and themes to be used as inspiration for the project. DO NOT REMOVE THE FOLDER UNLESS SPECIFICALLY TOLD TO DO SO
+The `tailwind-plus` folder contains Tailwind components and themes to be used as inspiration for the project. Do not remove the folder unless specifically asked.
