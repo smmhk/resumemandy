@@ -21,11 +21,12 @@ Open `http://localhost:8080`. Vite provides hot module replacement. For a dev se
 npm exec -- tsc --noEmit -p tsconfig.app.json
 npm exec -- tsc --noEmit -p tsconfig.node.json
 npm run lint
+npm test
 npm run build
 npm run preview
 ```
 
-`npm run build` writes production files to `dist/`. See [the Phase 2 migration report](docs/PHASE_02_MIGRATION_REPORT.md) for the ESLint baseline and verification results.
+`npm test` uses Node.js 24's built-in test runner and TypeScript support. `npm run build` writes production files to `dist/`. See [the Phase 2 migration report](docs/PHASE_02_MIGRATION_REPORT.md) for the baseline and [the Phase 5 code quality report](docs/PHASE_05_CODE_QUALITY_REPORT.md) for the updated validation results.
 
 ## Assets and repository history
 
