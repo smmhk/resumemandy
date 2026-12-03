@@ -1,8 +1,7 @@
 import ImageGallery, { type GalleryImage } from "@/components/ImageGallery";
-import homeAsset from "@/assets/mancouver-home.png.asset.json";
 
 const screenshots: GalleryImage[] = [
-  { label: "Main Page", url: homeAsset.url },
+  { label: "Main Page", url: "/images/mancouver-home.png" },
 ];
 
 interface MancouverGalleryProps {

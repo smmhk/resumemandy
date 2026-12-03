@@ -13,8 +13,6 @@ import type {
   SocialLink,
 } from "@/types/portfolio";
 
-import avatarAsset from "@/assets/Mandy.png.asset.json";
-import charlieScreenshotAsset from "@/assets/charlie-chocolate-screenshot.png.asset.json";
 
 // ===== Portfolio Data =====
 
@@ -25,7 +23,7 @@ export const personalInfo: PersonalInfo = {
   location: { city: "Vancouver, BC", country: "Canada" },
   website: "github.com/smmhk",
   email: "smmhk21@gmail.com",
-  avatar: avatarAsset.url,
+  avatar: "/images/Mandy%20(1).png",
   bio: "I’m a data-focused engineer with over five years of experience building and maintaining e-commerce backend systems for AmorePacific, along with a degree in Statistics. My background in transactional systems, relational databases, and API integrations informs how I build data pipelines today. For Chocolate Commerce, I built an end-to-end online order pipeline and published an interactive sales dashboard. I’m now extending the analytics workflow to include in-store POS orders.",
   careerHighlights: [
     "5+ years E-commerce Backend Development",
@@ -139,7 +137,7 @@ export const projects: Project[] = [
       { label: "POS System", url: "https://chocoflavor.dev/pos" },
     ],
     githubUrl: "https://github.com/smmhk/chocolate-commerce-data-platform",
-    imageUrl: charlieScreenshotAsset.url,
+    imageUrl: "/images/charlie-chocolate-screenshot.png",
     status: "active",
     category: "Online Analytics Live · POS Integration in Progress",
     featured: true,
