@@ -152,6 +152,15 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/smmhk/mancouver",
     status: "active",
     category: "Personal Project | AI-Assisted Development",
+    plannedVersion: {
+      name: "🎾 Mancouver V2",
+      category: "AI-enabled Tennis Community Platform",
+      description:
+        "Redesigning the existing tennis community platform. Planned features include AI-assisted scheduling, availability-based coordination, personalized notifications, and human-in-the-loop decision-making.",
+      focusAreas: ["AI Fluency 4D", "AI-assisted Development", "Requirements Engineering", "PWA & Web Push", "Responsible AI"],
+      projectStarted: "December 2026",
+      targetRelease: "Spring 2027",
+    },
     featured: false,
   },
   {

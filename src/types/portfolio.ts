@@ -74,6 +74,14 @@ export interface Project {
   featured?: boolean;
   highlights?: string[];
   pipeline?: string[];
+  plannedVersion?: {
+    name: string;
+    category: string;
+    description: string;
+    focusAreas: string[];
+    projectStarted: string;
+    targetRelease: string;
+  };
   additional?: boolean;
 }
 

@@ -123,6 +123,37 @@ export default function ProjectsSection({ featuredOnly = false }: { featuredOnly
 
               {project.id === "proj-4" && <SlideGallery title={project.name} />}
               {project.id === "proj-5" && <MancouverGallery title={project.name} />}
+
+              {project.plannedVersion && (
+                <section className="mt-8 space-y-3 border-t border-border pt-6">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <h4 className="text-large leading-tight">{project.plannedVersion.name}</h4>
+                    <span className="text-tiny px-2.5 py-1 border border-border rounded-sm">In Planning</span>
+                  </div>
+                  <p className="text-small text-muted-foreground">{project.plannedVersion.category}</p>
+                  <p className="text-body leading-relaxed">{project.plannedVersion.description}</p>
+                  <div>
+                    <p className="text-small font-medium">Project focus</p>
+                    <ul className="mt-2 flex flex-wrap gap-2">
+                      {project.plannedVersion.focusAreas.map((focusArea) => (
+                        <li key={focusArea} className="text-tiny px-2.5 py-1 border border-border rounded-sm">
+                          {focusArea}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <dl className="flex flex-wrap gap-x-6 gap-y-2 text-small">
+                    <div>
+                      <dt className="text-muted-foreground">Project started</dt>
+                      <dd>{project.plannedVersion.projectStarted}</dd>
+                    </div>
+                    <div>
+                      <dt className="text-muted-foreground">Target release</dt>
+                      <dd>{project.plannedVersion.targetRelease}</dd>
+                    </div>
+                  </dl>
+                </section>
+              )}
             </div>
 
           </div>
